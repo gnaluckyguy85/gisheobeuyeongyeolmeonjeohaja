@@ -52,6 +52,18 @@
       "created_at": "2026-12-17T12:19:53.759Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "8569a1ba-9993-4acd-bcf6-26026ce2e49a",
+      "role": "user",
+      "content": "필요하면수정해야지 심층검토해줘",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-17T12:20:36.489Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
