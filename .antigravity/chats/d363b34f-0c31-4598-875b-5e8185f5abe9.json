@@ -4,5 +4,18 @@
   "createdAt": "2026-12-17T12:14:13.024Z",
   "filename": "d363b34f-0c31-4598-875b-5e8185f5abe9.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "5add3f8b-c3e3-4b14-841f-5c4f698cb9ce",
+      "role": "user",
+      "content": "https://github.com/gnaluckyguy85/chatbot.git",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-17T12:14:15.376Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
