@@ -88,6 +88,42 @@
       "created_at": "2026-12-17T12:05:23.492Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "4861f2b3-9426-4c80-94a1-974942b2718f",
+      "role": "agent",
+      "content": "좋습니다! 제가 직접 GitHub에 접속하거나 저장소를 연결할 수는 없기 때문에, 앱에서 직접 아래 순서대로 진행해 주셔야 합니다.\n\n### 방법 안내\n1. **이미 GitHub에 있는 챗봇 저장소를 불러오고 싶을 때**\n   - 앱의 프로젝트(또는 저장소) 목록에서 **해당 챗봇 GitHub 저장소를 선택해 새 채팅/프로젝트로 열어 주세요.**\n   - 그 채팅에서 말씀해 주시면 제가 저장소 안의 모든 챗봇 코드를 바로 확인하고 한국어로 분석해 드릴 수 있습니다.\n\n2. **지금 이 프로젝트를 GitHub에 연결하고 싶을 때**\n   - 현재 채팅 화면 **상단의 GitHub 아이콘**을 눌러 저장소를 연결해 주세요. (연결하시면 지금까지의 작업 기록 전체가 함께 연동됩니다.)\n\n연결하거나 해당 챗봇 저장소에서 다시 불러주시면 바로 코드를 살펴보겠습니다! 혹시 진행 중에 막히는 부분이 있으면 말씀해 주세요.",
+      "status": "completed",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "3eaba503-9ce8-4365-8c4d-7189f619a4dd",
+      "created_at": "2026-12-17T12:05:38.945Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "2eb3af0e-dcb6-44f6-9a20-c213dcca0b6b",
+      "role": "user",
+      "content": "깃허브연결해줘",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-17T12:05:52.524Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "dca8cea5-1aec-4db3-9da7-2d55e255ccbd",
+      "role": "agent",
+      "content": "제가 직접 GitHub 저장소를 만들거나 연결할 수는 없어서, 앱에서 직접 한 번만 눌러 주셔야 합니다.\n\n### GitHub 연결 방법\n1. 현재 **채팅 화면 상단에 있는 GitHub 마크(아이콘)**를 눌러 주세요.\n2. 안내에 따라 GitHub 저장소를 연결해 주세요.\n\n연결하시면 이 프로젝트의 전체 작업 기록이 해당 저장소로 함께 연동됩니다. (연결하기 전에도 프로젝트는 자동으로 안전하게 보관되고 있습니다.)\n\n연결하신 뒤 다시 말씀해 주세요!",
+      "status": "completed",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "2eb3af0e-dcb6-44f6-9a20-c213dcca0b6b",
+      "created_at": "2026-12-17T12:06:06.304Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
