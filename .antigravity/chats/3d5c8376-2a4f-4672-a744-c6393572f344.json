@@ -3,6 +3,19 @@
   "name": "반영하고 진행이어가죠",
   "createdAt": "2026-12-18T02:07:36.476Z",
   "filename": "3d5c8376-2a4f-4672-a744-c6393572f344.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "217dbb6e-e314-4f87-ab55-2a3f55fe94fb",
+      "role": "user",
+      "content": "반영하고 진행이어가죠",
+      "status": "cancelled",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-18T02:07:39.194Z",
+      "sender": "ios",
+      "is_cancelled": true
+    }
+  ]
 }
