@@ -172,6 +172,18 @@
       "created_at": "2026-12-18T02:09:59.506Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "c70a5502-cf72-4e17-8ce8-7b7e8948d44b",
+      "role": "user",
+      "content": "이거내용복사해줘",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-18T02:16:21.533Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
